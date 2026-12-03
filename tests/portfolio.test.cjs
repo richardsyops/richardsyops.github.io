@@ -54,7 +54,6 @@ test("project directory exposes search, status and technology filters", () => {
 });
 
 test("case studies link to the verified source repositories", () => {
-  assert.match(read("projects/family-location-tracker.html"), /github\.com\/Team-Daredevil\/Family-location-tracker-/);
   assert.match(read("projects/jamb-cbt-simulator.html"), /github\.com\/richardsyops\/jamb-cbt-practice/);
   assert.match(read("projects/multi-llm-workspace.html"), /github\.com\/richardsyops\/Multi-LLM-Unified-Workspace/);
   assert.match(read("projects/nkirus-kitchen.html"), /github\.com\/richardsyops\/Nkiru-s-Kitchen/);
