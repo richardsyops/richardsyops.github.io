@@ -70,5 +70,39 @@
       "JavaScript"
     ],
     "art": "voidwalker"
+  },
+  {
+    "name": "Zicora Local Desktop Assistant",
+    "url": "projects/zicora-local-assistant.html",
+    "category": "AI & productivity",
+    "status": "experiment",
+    "statusLabel": "Local desktop experiment",
+    "summary": "A Linux desktop assistant with a local-only FastAPI server, per-launch access token, SQLite chat sessions, provider fallback and approval-gated persistent changes.",
+    "technologies": [
+      "Python",
+      "FastAPI",
+      "SQLite",
+      "Ollama",
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "art": "zicora"
+  },
+  {
+    "name": "FocusForge Study Hub",
+    "url": "projects/focusforge-study-hub.html",
+    "category": "Education & productivity",
+    "status": "experiment",
+    "statusLabel": "Local-first study app",
+    "summary": "A four-page study companion with task management, a configurable focus timer, optional browser notifications and device-local progress tracking.",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "localStorage",
+      "Web Notifications"
+    ],
+    "art": "focusforge"
   }
 ]
