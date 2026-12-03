@@ -20,7 +20,7 @@
     "category": "Education & practice",
     "status": "experiment",
     "statusLabel": "Practice prototype",
-    "summary": "A browser-based CBT practice prototype with timed questions, subject navigation, answer selection and review flags. Its score is for practice, not official JAMB scoring.",
+    "summary": "A browser-based CBT practice app with timed sessions, answer review, resumable attempts, tested scoring and offline app-shell caching after the first online load.",
     "technologies": [
       "HTML",
       "CSS",
