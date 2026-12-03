@@ -1,42 +1,35 @@
-# Richard Dev — Portfolio
+# Dauntless Dev — Portfolio
 
-A responsive, creative-editorial portfolio for Richard Oladele.
+A responsive, multi-page portfolio for Dauntless Dev, built with plain HTML, CSS and JavaScript for GitHub Pages.
+
+## Features
+
+- Separate Home, About, Projects, Contact and individual project case-study pages.
+- Four switchable themes: Dark Tech, Minimalist Premium, Modern Creative and Cyberpunk.
+- Theme preference is saved in the visitor's browser and shared across pages.
+- Searchable and filterable project directory loaded from `data/projects.json`.
+- Project case studies link to their source repositories where the correct public repository is available.
+- Responsive navigation and reduced-motion support.
+- No build step, framework, backend or package installation.
 
 ## Run locally
 
-No build tools or package installation required.
-
-1. Download or clone this repository.
-2. Open `index.html` in a browser.
-
-For a local development server, run:
+From the repository root:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Then visit `http://localhost:8000`.
+Open http://localhost:8000.
 
-## Before publishing
+## Project status and review
 
-- Confirm the public project links and project descriptions.
-- Add a professional email address or a working contact form.
-- Add LinkedIn and any other professional profiles you want public.
-- Replace any project marked "experiment" or "in development" when its status changes.
-- Add real screenshots as the projects become ready to show.
+Project entries are labelled according to their current state. Experiments and prototypes are not presented as production-ready products.
 
-## Deploy with GitHub Pages
+The active Family Location Tracker repository is [Team-Daredevil/Family-location-tracker-](https://github.com/Team-Daredevil/Family-location-tracker-). Background SOS notifications remain in review and require VAPID configuration, deployment and real-device testing before release.
 
-1. Create a public repository named `richardsyops.github.io` under your GitHub account.
-2. Upload the contents of this project to the repository root.
-3. In GitHub, open **Settings → Pages**.
-4. Set the source to **Deploy from a branch**, select `main` and `/ (root)`, then save.
-5. After deployment, the site should be available at `https://richardsyops.github.io`.
+The Nkiru's Kitchen case study reflects the multi-page concept and labels the order form as a non-sending demo. The Contact page links to the GitHub profile rather than displaying an unverified email address or a non-functional form.
 
-## Project structure
+## Deployment
 
-- `index.html` — page content and structure
-- `styles.css` — layout, typography, responsive styling
-- `script.js` — mobile navigation and dynamic footer year
-
-The page uses Google Fonts. A system-font fallback remains available if the font service cannot load.
+GitHub Pages can serve this repository directly from the root of the `main` branch. Review the feature branch, test all pages and themes, then merge when ready.
