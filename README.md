@@ -26,9 +26,9 @@ Open http://localhost:8000.
 
 Project entries are labelled according to their current state. Experiments and prototypes are not presented as production-ready products.
 
-The current Family Location Tracker core version is still being developed in a local worktree. Its exact remote repository has not yet been confirmed, so the case study does not link the older prototype as if it were the current source.
+The active Family Location Tracker repository is [Team-Daredevil/Family-location-tracker-](https://github.com/Team-Daredevil/Family-location-tracker-). Background SOS notifications remain in review and require VAPID configuration, deployment and real-device testing before release.
 
-The Contact page links to the verified GitHub profile rather than displaying an unconfirmed email address or a non-functional contact form.
+The Nkiru's Kitchen case study reflects the multi-page concept and labels the order form as a non-sending demo. The Contact page links to the GitHub profile rather than displaying an unverified email address or a non-functional form.
 
 ## Deployment
 
