@@ -5,7 +5,7 @@
     "category": "Safety & connectivity",
     "status": "development",
     "statusLabel": "In development",
-    "summary": "A privacy-conscious family location-sharing project focused on approved members, clear access and essential safety functions.",
+    "summary": "A family location-sharing prototype exploring approved-member access, map navigation and essential safety functions. Not a finished safety product.",
     "technologies": [
       "JavaScript",
       "Firebase",
@@ -19,7 +19,7 @@
     "category": "AI & productivity",
     "status": "experiment",
     "statusLabel": "Experiment",
-    "summary": "A FastAPI workspace connecting language-model requests, SQLite conversation history and optional web-search context.",
+    "summary": "A FastAPI experiment connecting language-model requests, SQLite conversation history and optional web-search context. Runtime and security checks remain.",
     "technologies": [
       "Python",
       "FastAPI",
@@ -34,7 +34,7 @@
     "category": "Education & practice",
     "status": "experiment",
     "statusLabel": "Practice prototype",
-    "summary": "A browser-based CBT practice interface with timed questions, subject navigation, answer selection and review flags.",
+    "summary": "A browser-based CBT practice prototype with timed questions, subject navigation, answer selection and review flags. Its score is for practice, not official JAMB scoring.",
     "technologies": [
       "HTML",
       "CSS",
@@ -49,7 +49,7 @@
     "category": "Frontend & interface design",
     "status": "experiment",
     "statusLabel": "Frontend concept",
-    "summary": "A Nigerian restaurant landing-page concept with a filterable menu, Adire-inspired visual details and a demo order modal.",
+    "summary": "A multi-page restaurant website concept with a JSON-driven menu, search and category filters. Contact and ordering workflows are demonstrative only.",
     "technologies": [
       "HTML",
       "CSS",
@@ -63,7 +63,7 @@
     "category": "Frontend & personal branding",
     "status": "experiment",
     "statusLabel": "Website project",
-    "summary": "A multi-page personal website exploring a responsive dark visual system, profile pages and project presentation.",
+    "summary": "A multi-page personal website exploring responsive layouts, accessible navigation and project presentation.",
     "technologies": [
       "HTML",
       "CSS",
