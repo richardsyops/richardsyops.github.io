@@ -9,7 +9,6 @@ const pages = [
   "about.html",
   "projects.html",
   "contact.html",
-  "projects/family-location-tracker.html",
   "projects/multi-llm-workspace.html",
   "projects/jamb-cbt-simulator.html",
   "projects/nkirus-kitchen.html",
@@ -34,7 +33,7 @@ test("all public pages include shared navigation, theme control and local assets
 
 test("project directory data is valid and every case-study route exists", () => {
   const projects = JSON.parse(read("data/projects.json"));
-  assert.equal(projects.length, 5);
+  assert.equal(projects.length, 4);
   for (const project of projects) {
     assert.ok(project.name);
     assert.ok(project.summary);
