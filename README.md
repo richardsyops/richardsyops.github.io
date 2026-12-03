@@ -1,42 +1,58 @@
-# Richard Dev — Portfolio
+# Dauntless Dev — Developer Portfolio
 
-A responsive, creative-editorial portfolio for Richard Oladele.
+A multi-page developer portfolio with four selectable visual themes. Built with semantic HTML, CSS and vanilla JavaScript.
+
+## Pages
+
+- `index.html` — overview and selected projects
+- `about.html` — approach, background and skills
+- `projects.html` — project archive with category filters
+- `contact.html` — collaboration information and GitHub contact link
+
+## Features
+
+- Four themes: Midnight, Paper, Neon and Forest
+- Theme preference persists in the browser
+- Responsive navigation for mobile and desktop
+- Project filters for Web, Software and Design
+- Reduced-motion support
+- No framework or runtime dependencies
 
 ## Run locally
 
-No build tools or package installation required.
-
-1. Download or clone this repository.
-2. Open `index.html` in a browser.
-
-For a local development server, run:
+Use Node.js 18+ for the optional test scripts. The website itself is static.
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Then visit `http://localhost:8000`.
+Open http://localhost:8000.
 
-## Before publishing
+Run quality checks:
 
-- Confirm the public project links and project descriptions.
-- Add a professional email address or a working contact form.
-- Add LinkedIn and any other professional profiles you want public.
-- Replace any project marked "experiment" or "in development" when its status changes.
-- Add real screenshots as the projects become ready to show.
+```bash
+npm test
+npm run check
+```
 
-## Deploy with GitHub Pages
+## Featured repositories
 
-1. Create a public repository named `richardsyops.github.io` under your GitHub account.
-2. Upload the contents of this project to the repository root.
-3. In GitHub, open **Settings → Pages**.
-4. Set the source to **Deploy from a branch**, select `main` and `/ (root)`, then save.
-5. After deployment, the site should be available at `https://richardsyops.github.io`.
+- [Family Location Tracker](https://github.com/Team-Daredevil/Family-location-tracker-)
+- [JAMB CBT Practice Simulator](https://github.com/richardsyops/jamb-cbt-practice)
+- [Multi-LLM Unified Workspace](https://github.com/richardsyops/Multi-LLM-Unified-Workspace)
+- [Nkiru's Kitchen](https://github.com/richardsyops/Nkiru-s-Kitchen)
 
-## Project structure
+Project statuses are labelled honestly. In-development and experimental work should not be mistaken for production services.
 
-- `index.html` — page content and structure
-- `styles.css` — layout, typography, responsive styling
-- `script.js` — mobile navigation and dynamic footer year
+## Contact
 
-The page uses Google Fonts. A system-font fallback remains available if the font service cannot load.
+Use the [GitHub profile](https://github.com/richardsyops) to start a conversation.
+
+## License
+
+No license has been specified. Ask the repository owner before reusing or redistributing the code.
+
+
+## GitHub Pages deployment
+
+This repository is the public GitHub Pages site for the account. After reviewing and merging the site update into `main`, check **Settings → Pages** and ensure the deployment source is set to the `main` branch and repository root. The published URL is `https://richardsyops.github.io` when Pages is enabled.
