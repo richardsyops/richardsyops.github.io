@@ -5,7 +5,7 @@
     "category": "Safety & connectivity",
     "status": "development",
     "statusLabel": "In development",
-    "summary": "A family location-sharing prototype exploring approved-member access, map navigation and essential safety functions. Not a finished safety product.",
+    "summary": "An active family location-sharing project with approved-member access, live GPS updates, map navigation and essential SOS safety workflows. Background push notification work remains under review.",
     "technologies": [
       "JavaScript",
       "Firebase",
@@ -49,7 +49,7 @@
     "category": "Frontend & interface design",
     "status": "experiment",
     "statusLabel": "Frontend concept",
-    "summary": "A multi-page restaurant website concept with a JSON-driven menu, search and category filters. Contact and ordering workflows are demonstrative only.",
+    "summary": "A multi-page Nigerian restaurant website concept with responsive navigation, food photography, menu filters and a clearly labelled demo-only order form.",
     "technologies": [
       "HTML",
       "CSS",
