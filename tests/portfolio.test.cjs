@@ -13,7 +13,9 @@ const pages = [
   "projects/multi-llm-workspace.html",
   "projects/jamb-cbt-simulator.html",
   "projects/nkirus-kitchen.html",
-  "projects/voidwalker-website.html"
+  "projects/voidwalker-website.html",
+  "projects/zicora-local-assistant.html",
+  "projects/focusforge-study-hub.html"
 ];
 const read = (file) => fs.readFileSync(path.join(root, file), "utf8");
 
@@ -34,7 +36,7 @@ test("all public pages include shared navigation, theme control and local assets
 
 test("project directory data is valid and every case-study route exists", () => {
   const projects = JSON.parse(read("data/projects.json"));
-  assert.equal(projects.length, 5);
+  assert.equal(projects.length, 7);
   for (const project of projects) {
     assert.ok(project.name);
     assert.ok(project.summary);
@@ -78,4 +80,11 @@ test("theme preference and menu interactions are implemented", () => {
   assert.match(js, /localStorage\.setItem/);
   assert.match(js, /aria-expanded/);
   assert.match(css, /prefers-reduced-motion/);
+});
+
+test("project card rendering escapes content and constrains internal routes", () => {
+  const js = read("script.js");
+  assert.match(js, /escapeHTML/);
+  assert.match(js, /safeUrl/);
+  assert.match(js, /projects\\/\[a-z0-9-\]\+\\.html/);
 });
