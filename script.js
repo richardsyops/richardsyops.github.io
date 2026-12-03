@@ -44,7 +44,15 @@
             const text = [p.name,p.summary,p.category,...p.technologies].join(" ").toLowerCase();
             return text.includes(query) && (!status.value || p.status === status.value) && (!tech.value || p.technologies.includes(tech.value));
           });
-          projectGrid.innerHTML = filtered.length ? filtered.map(p => `<article class="project-card"><a href="${p.url}"><div class="project-art ${p.art}" aria-hidden="true">${p.art === "tracker" ? '<div class="art-map"><i class="pin"></i><i class="pin p2"></i></div>' : p.art === "workspace" ? '<div class="art-window"><small>UNIFIED WORKSPACE</small><strong>One place.<br>Multiple models.</strong></div>' : '<div class="art-terminal">$ initialize workspace<br><span>✓ local service ready</span><br>$ organize ideas_</div>'}</div><div class="project-card-body"><div class="meta"><span>${p.category}</span><span>${p.statusLabel}</span></div><h3>${p.name}</h3><p>${p.summary}</p><div class="tags">${p.technologies.map(t => `<span class="tag">${t}</span>`).join("")}</div><span class="text-link">Explore project ↗</span></div></a></article>`).join("") : '<div class="empty-state">No projects match those filters. Try a different search.</div>';
+          projectGrid.innerHTML = filtered.length ? filtered.map(p => {
+            let art = '<div class="art-terminal">$ initialize workspace<br><span>✓ local service ready</span><br>$ organize ideas_</div>';
+            if (p.art === "tracker") art = '<div class="art-map"><i class="pin"></i><i class="pin p2"></i></div>';
+            if (p.art === "workspace") art = '<div class="art-window"><small>UNIFIED WORKSPACE</small><strong>One place.<br>Multiple models.</strong></div>';
+            if (p.art === "exam") art = '<div class="art-window"><small>CBT PRACTICE</small><strong>60 QUESTIONS<br>02:00:00</strong></div>';
+            if (p.art === "kitchen") art = '<div class="art-window"><small>NKIRU’S KITCHEN</small><strong>MENU / ORDER</strong></div>';
+            if (p.art === "voidwalker") art = '<div class="art-terminal">VOID-WALKER<br><span>PERSONAL WEBSITE</span></div>';
+            return `<article class="project-card"><a href="${p.url}"><div class="project-art ${p.art}" aria-hidden="true">${art}</div><div class="project-card-body"><div class="meta"><span>${p.category}</span><span>${p.statusLabel}</span></div><h3>${p.name}</h3><p>${p.summary}</p><div class="tags">${p.technologies.map(t => `<span class="tag">${t}</span>`).join("")}</div><span class="text-link">Explore project ↗</span></div></a></article>`;
+          }).join("") : '<div class="empty-state">No projects match those filters. Try a different search.</div>';
           document.querySelector("[data-results-count]").textContent = `${filtered.length} project${filtered.length === 1 ? "" : "s"}`;
         };
         [search,status,tech].forEach(el => el.addEventListener("input",render));
