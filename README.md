@@ -10,7 +10,7 @@ A responsive, multi-page portfolio for Dauntless Dev, built with plain HTML, CSS
 - Searchable and filterable project directory loaded from `data/projects.json`.
 - Project case studies link to their source repositories where the correct public repository is available.
 - Responsive navigation and reduced-motion support.
-- No build step, framework, backend or package installation.
+- No runtime build step or framework; Node is used only for dependency-free validation.
 
 ## Run locally
 
@@ -25,8 +25,6 @@ Open http://localhost:8000.
 ## Project status and review
 
 Project entries are labelled according to their current state. Experiments and prototypes are not presented as production-ready products.
-
-The active Family Location Tracker repository is [Team-Daredevil/Family-location-tracker-](https://github.com/Team-Daredevil/Family-location-tracker-). Background SOS notifications remain in review and require VAPID configuration, deployment and real-device testing before release.
 
 The Nkiru's Kitchen case study reflects the multi-page concept and labels the order form as a non-sending demo. The Contact page links to the GitHub profile rather than displaying an unverified email address or a non-functional form.
 
