@@ -1,19 +1,5 @@
 [
   {
-    "name": "Family Location Tracker",
-    "url": "projects/family-location-tracker.html",
-    "category": "Safety & connectivity",
-    "status": "development",
-    "statusLabel": "In development",
-    "summary": "An active family location-sharing project with approved-member access, live GPS updates, map navigation and essential SOS safety workflows. Background push notification work remains under review.",
-    "technologies": [
-      "JavaScript",
-      "Firebase",
-      "Leaflet"
-    ],
-    "art": "tracker"
-  },
-  {
     "name": "Multi-LLM Unified Workspace",
     "url": "projects/multi-llm-workspace.html",
     "category": "AI & productivity",
