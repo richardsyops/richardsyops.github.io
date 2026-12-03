@@ -1,42 +1,29 @@
 # Richard Dev — Portfolio
 
-A responsive, creative-editorial portfolio for Richard Oladele.
+A responsive, multi-page portfolio for Richard Oladele, built with plain HTML, CSS and JavaScript for GitHub Pages.
+
+## Features
+- Separate Home, About, Projects, Contact and project case-study pages.
+- Four switchable themes: Dark Tech, Minimalist Premium, Modern Creative and Cyberpunk.
+- Theme preference is saved in the visitor's browser and shared across pages.
+- Searchable and filterable project gallery loaded from `data/projects.json`.
+- Responsive navigation and reduced-motion support.
+- No build step, framework, backend or package installation.
 
 ## Run locally
-
-No build tools or package installation required.
-
-1. Download or clone this repository.
-2. Open `index.html` in a browser.
-
-For a local development server, run:
+From the repository root:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Then visit `http://localhost:8000`.
+Open http://localhost:8000.
 
 ## Before publishing
+- Verify project repository URLs and add screenshots when ready.
+- Add a real professional email address if you want direct email contact.
+- Keep project statuses accurate; experiments are not presented as finished products.
+- The contact page currently opens an email draft via the visitor's email application; replace the placeholder only after confirming the correct address.
 
-- Confirm the public project links and project descriptions.
-- Add a professional email address or a working contact form.
-- Add LinkedIn and any other professional profiles you want public.
-- Replace any project marked "experiment" or "in development" when its status changes.
-- Add real screenshots as the projects become ready to show.
-
-## Deploy with GitHub Pages
-
-1. Create a public repository named `richardsyops.github.io` under your GitHub account.
-2. Upload the contents of this project to the repository root.
-3. In GitHub, open **Settings → Pages**.
-4. Set the source to **Deploy from a branch**, select `main` and `/ (root)`, then save.
-5. After deployment, the site should be available at `https://richardsyops.github.io`.
-
-## Project structure
-
-- `index.html` — page content and structure
-- `styles.css` — layout, typography, responsive styling
-- `script.js` — mobile navigation and dynamic footer year
-
-The page uses Google Fonts. A system-font fallback remains available if the font service cannot load.
+## Deployment
+GitHub Pages can serve this repository directly from the root of the `main` branch. Merge the reviewed feature branch into `main` when ready.
