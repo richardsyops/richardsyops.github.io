@@ -1,0 +1,29 @@
+name: Validate Dauntless Dev portfolio
+
+on:
+  push:
+    branches:
+      - main
+      - feature/multi-page-multi-theme
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Run portfolio tests
+        run: npm test
+
+      - name: Check JavaScript syntax
+        run: npm run check
