@@ -1,6 +1,6 @@
-# Richard Dev — Portfolio
+# Dauntless Dev — Portfolio
 
-A responsive, multi-page portfolio for Richard Oladele, built with plain HTML, CSS and JavaScript for GitHub Pages.
+A responsive, multi-page portfolio for Dauntless Dev, built with plain HTML, CSS and JavaScript for GitHub Pages.
 
 ## Features
 
