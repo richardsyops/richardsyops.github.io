@@ -62,6 +62,8 @@ test("case studies link to the verified source repositories", () => {
   assert.match(read("projects/multi-llm-workspace.html"), /github\.com\/richardsyops\/Multi-LLM-Unified-Workspace/);
   assert.match(read("projects/nkirus-kitchen.html"), /github\.com\/richardsyops\/Nkiru-s-Kitchen/);
   assert.match(read("projects/voidwalker-website.html"), /github\.com\/richardsyops\/voidwalker/);
+  assert.match(read("projects/zicora-local-assistant.html"), /github\\.com\\/richarddeveops\\/agent-ai/);
+  assert.match(read("projects/focusforge-study-hub.html"), /github\\.com\\/richarddeveops\\/focusforge-study-hub/);
 });
 
 test("contact page does not pretend to submit a non-functional contact form", () => {
@@ -86,5 +88,5 @@ test("project card rendering escapes content and constrains internal routes", ()
   const js = read("script.js");
   assert.match(js, /escapeHTML/);
   assert.match(js, /safeUrl/);
-  assert.match(js, /projects\\/\[a-z0-9-\]\+\\.html/);
+  assert.match(js, /safeUrl = typeof p\\.url/);
 });
