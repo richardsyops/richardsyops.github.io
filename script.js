@@ -3,7 +3,8 @@
   const themeSelect = document.querySelector("[data-theme-select]");
   const themeKey = "richard-dev-theme";
   const themes = ["dark-tech", "minimal-premium", "modern-creative", "cyberpunk"];
-  const savedTheme = localStorage.getItem(themeKey);
+  let savedTheme = null;
+  try { savedTheme = localStorage.getItem(themeKey); } catch (_) {}
   const initialTheme = themes.includes(savedTheme) ? savedTheme : "minimal-premium";
   root.dataset.theme = initialTheme;
   if (themeSelect) themeSelect.value = initialTheme;
@@ -11,7 +12,7 @@
     const next = themeSelect.value;
     if (!themes.includes(next)) return;
     root.dataset.theme = next;
-    localStorage.setItem(themeKey, next);
+    try { localStorage.setItem(themeKey, next); } catch (_) {}
   });
 
   const menuButton = document.querySelector(".menu-toggle");
@@ -55,7 +56,8 @@
           }).join("") : '<div class="empty-state">No projects match those filters. Try a different search.</div>';
           document.querySelector("[data-results-count]").textContent = `${filtered.length} project${filtered.length === 1 ? "" : "s"}`;
         };
-        [search,status,tech].forEach(el => el.addEventListener("input",render));
+        search.addEventListener("input", render);
+        [status, tech].forEach(el => el.addEventListener("change", render));
         render();
       })
       .catch(() => { projectGrid.innerHTML = '<p class="notice">Project information could not be loaded. Please refresh the page.</p>'; });
