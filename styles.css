@@ -20,3 +20,7 @@ body[data-theme=dark-tech] .project-art.kitchen,
 body[data-theme=cyberpunk] .project-art.kitchen{background:linear-gradient(135deg,#43283d,#202536)}
 body[data-theme=dark-tech] .project-art.voidwalker,
 body[data-theme=cyberpunk] .project-art.voidwalker{background:linear-gradient(135deg,#202b43,#17202e)}
+
+
+.project-art.zicora { background: radial-gradient(circle at 75% 20%, rgba(91, 141, 255, .28), transparent 35%), linear-gradient(135deg, #151c31, #263a5c); }
+.project-art.focusforge { background: radial-gradient(circle at 20% 80%, rgba(255, 122, 112, .28), transparent 38%), linear-gradient(135deg, #272042, #4a376c); }
