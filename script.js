@@ -1,4 +1,5 @@
 (() => {
+  const escapeHTML = value => String(value ?? "").replace(/[&<>"']/g, char => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char]);
   const root = document.body;
   const themeSelect = document.querySelector("[data-theme-select]");
   const themeKey = "richard-dev-theme";
@@ -52,7 +53,12 @@
             if (p.art === "exam") art = '<div class="art-window"><small>CBT PRACTICE</small><strong>60 QUESTIONS<br>02:00:00</strong></div>';
             if (p.art === "kitchen") art = '<div class="art-window"><small>NKIRU’S KITCHEN</small><strong>MENU / ORDER</strong></div>';
             if (p.art === "voidwalker") art = '<div class="art-terminal">VOID-WALKER<br><span>PERSONAL WEBSITE</span></div>';
-            return `<article class="project-card"><a href="${p.url}"><div class="project-art ${p.art}" aria-hidden="true">${art}</div><div class="project-card-body"><div class="meta"><span>${p.category}</span><span>${p.statusLabel}</span></div><h3>${p.name}</h3><p>${p.summary}</p><div class="tags">${p.technologies.map(t => `<span class="tag">${t}</span>`).join("")}</div><span class="text-link">Explore project ↗</span></div></a></article>`;
+            if (p.art === "zicora") art = '<div class="art-window"><small>LOCAL DESKTOP ASSISTANT</small><strong>Local first.<br>Actions with approval.</strong></div>';
+            if (p.art === "focusforge") art = '<div class="art-window"><small>FOCUSFORGE</small><strong>25:00<br>One step at a time.</strong></div>';
+            const safeUrl = typeof p.url === "string" && /^projects\/[a-z0-9-]+\.html$/.test(p.url) ? p.url : "projects.html";
+            const artTypes = ["tracker", "workspace", "exam", "kitchen", "voidwalker", "zicora", "focusforge"];
+            const safeArt = artTypes.includes(p.art) ? p.art : "workspace";
+            return `<article class="project-card"><a href="${safeUrl}"><div class="project-art ${safeArt}" aria-hidden="true">${art}</div><div class="project-card-body"><div class="meta"><span>${escapeHTML(p.category)}</span><span>${escapeHTML(p.statusLabel)}</span></div><h3>${escapeHTML(p.name)}</h3><p>${escapeHTML(p.summary)}</p><div class="tags">${p.technologies.map(t => `<span class="tag">${escapeHTML(t)}</span>`).join("")}</div><span class="text-link">Explore project ↗</span></div></a></article>`;
           }).join("") : '<div class="empty-state">No projects match those filters. Try a different search.</div>';
           document.querySelector("[data-results-count]").textContent = `${filtered.length} project${filtered.length === 1 ? "" : "s"}`;
         };
