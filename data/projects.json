@@ -104,5 +104,21 @@
       "Web Notifications"
     ],
     "art": "focusforge"
+  },
+  {
+    "name": "OYSCATECH ResourcesHub",
+    "url": "projects/oyscatech-resourceshub.html",
+    "category": "Education & campus information",
+    "status": "development",
+    "statusLabel": "Platform foundation",
+    "summary": "A student-powered academic resources and campus information platform with a responsive multi-page frontend, searchable resources, course directory, noticeboard previews and detailed trust/moderation specifications.",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "GitHub Actions",
+      "Firebase Rules (starter)"
+    ],
+    "art": "campus"
   }
 ]
