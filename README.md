@@ -39,5 +39,6 @@ GitHub Pages can serve this repository directly from the root of the `main` bran
 
 - [Zicora Local Desktop Assistant](https://github.com/richarddeveops/agent-ai) — local Linux assistant with session persistence, provider fallback and approval-gated tools.
 - [FocusForge Study Hub](https://github.com/richarddeveops/focusforge-study-hub) — local-first study planner with tasks, a focus timer and progress tracking.
+- [OYSCATECH ResourcesHub](https://github.com/richarddeveops/oyscatech-resourceshub) — independent student-led academic resources and campus information platform foundation.
 
-These two source repositories are hosted on the owner's alternate GitHub account. Their case studies state their local-only and experimental limitations explicitly.
+These source repositories are hosted on the owner's alternate GitHub account. Their case studies state their local-only and experimental limitations explicitly.
