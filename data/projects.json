@@ -5,7 +5,7 @@
     "category": "Safety & connectivity",
     "status": "development",
     "statusLabel": "In development",
-    "summary": "A privacy-conscious family location-sharing project focused on approved members, clear access and essential safety tools.",
+    "summary": "A privacy-conscious family location-sharing project focused on approved members, clear access and essential safety functions.",
     "technologies": [
       "JavaScript",
       "Firebase",
@@ -14,12 +14,12 @@
     "art": "tracker"
   },
   {
-    "name": "Multi-LLM Workspace",
+    "name": "Multi-LLM Unified Workspace",
     "url": "projects/multi-llm-workspace.html",
     "category": "AI & productivity",
     "status": "experiment",
     "statusLabel": "Experiment",
-    "summary": "An experimental workspace exploring how multiple language models and research tools can fit into one focused interface.",
+    "summary": "A FastAPI workspace connecting language-model requests, SQLite conversation history and optional web-search context.",
     "technologies": [
       "Python",
       "FastAPI",
@@ -29,18 +29,46 @@
     "art": "workspace"
   },
   {
-    "name": "Void-Agent",
-    "url": "projects/void-agent.html",
-    "category": "Local AI",
+    "name": "JAMB CBT Practice Simulator",
+    "url": "projects/jamb-cbt-simulator.html",
+    "category": "Education & practice",
     "status": "experiment",
-    "statusLabel": "Experiment",
-    "summary": "A local AI workspace prototype exploring a lightweight backend, persistent conversations and practical personal workflows.",
+    "statusLabel": "Practice prototype",
+    "summary": "A browser-based CBT practice interface with timed questions, subject navigation, answer selection and review flags.",
     "technologies": [
-      "Python",
-      "FastAPI",
-      "SQLite",
-      "Ollama"
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "localStorage"
     ],
-    "art": "agent"
+    "art": "exam"
+  },
+  {
+    "name": "Nkiru's Kitchen",
+    "url": "projects/nkirus-kitchen.html",
+    "category": "Frontend & interface design",
+    "status": "experiment",
+    "statusLabel": "Frontend concept",
+    "summary": "A Nigerian restaurant landing-page concept with a filterable menu, Adire-inspired visual details and a demo order modal.",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "art": "kitchen"
+  },
+  {
+    "name": "Void-Walker Website",
+    "url": "projects/voidwalker-website.html",
+    "category": "Frontend & personal branding",
+    "status": "experiment",
+    "statusLabel": "Website project",
+    "summary": "A multi-page personal website exploring a responsive dark visual system, profile pages and project presentation.",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "art": "voidwalker"
   }
 ]
