@@ -3,14 +3,17 @@
 A responsive, multi-page portfolio for Richard Oladele, built with plain HTML, CSS and JavaScript for GitHub Pages.
 
 ## Features
-- Separate Home, About, Projects, Contact and project case-study pages.
+
+- Separate Home, About, Projects, Contact and individual project case-study pages.
 - Four switchable themes: Dark Tech, Minimalist Premium, Modern Creative and Cyberpunk.
 - Theme preference is saved in the visitor's browser and shared across pages.
-- Searchable and filterable project gallery loaded from `data/projects.json`.
+- Searchable and filterable project directory loaded from `data/projects.json`.
+- Project case studies link to their source repositories where the correct public repository is available.
 - Responsive navigation and reduced-motion support.
 - No build step, framework, backend or package installation.
 
 ## Run locally
+
 From the repository root:
 
 ```bash
@@ -19,11 +22,14 @@ python3 -m http.server 8000
 
 Open http://localhost:8000.
 
-## Before publishing
-- Verify project repository URLs and add screenshots when ready.
-- Add a real professional email address if you want direct email contact.
-- Keep project statuses accurate; experiments are not presented as finished products.
-- The contact page currently opens an email draft via the visitor's email application; replace the placeholder only after confirming the correct address.
+## Project status and review
+
+Project entries are labelled according to their current state. Experiments and prototypes are not presented as production-ready products.
+
+The current Family Location Tracker core version is still being developed in a local worktree. Its exact remote repository has not yet been confirmed, so the case study does not link the older prototype as if it were the current source.
+
+The Contact page links to the verified GitHub profile rather than displaying an unconfirmed email address or a non-functional contact form.
 
 ## Deployment
-GitHub Pages can serve this repository directly from the root of the `main` branch. Merge the reviewed feature branch into `main` when ready.
+
+GitHub Pages can serve this repository directly from the root of the `main` branch. Review the feature branch, test all pages and themes, then merge when ready.
