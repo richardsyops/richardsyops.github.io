@@ -14,9 +14,6 @@ const pages = [
   "projects/jamb-cbt-simulator.html",
   "projects/nkirus-kitchen.html",
   "projects/voidwalker-website.html",
-  "projects/zicora-local-assistant.html",
-  "projects/focusforge-study-hub.html",
-  "projects/oyscatech-resourceshub.html"
 ];
 const read = (file) => fs.readFileSync(path.join(root, file), "utf8");
 
@@ -37,7 +34,7 @@ test("all public pages include shared navigation, theme control and local assets
 
 test("project directory data is valid and every case-study route exists", () => {
   const projects = JSON.parse(read("data/projects.json"));
-  assert.equal(projects.length, 8);
+  assert.equal(projects.length, 5);
   for (const project of projects) {
     assert.ok(project.name);
     assert.ok(project.summary);
@@ -63,9 +60,6 @@ test("case studies link to the verified source repositories", () => {
   assert.match(read("projects/multi-llm-workspace.html"), /github\.com\/richardsyops\/Multi-LLM-Unified-Workspace/);
   assert.match(read("projects/nkirus-kitchen.html"), /github\.com\/richardsyops\/Nkiru-s-Kitchen/);
   assert.match(read("projects/voidwalker-website.html"), /github\.com\/richardsyops\/voidwalker/);
-  assert.ok(read("projects/zicora-local-assistant.html").includes("github.com/richarddeveops/agent-ai"));
-  assert.ok(read("projects/focusforge-study-hub.html").includes("github.com/richarddeveops/focusforge-study-hub"));
-  assert.ok(read("projects/oyscatech-resourceshub.html").includes("github.com/richarddeveops/oyscatech-resourceshub"));
 });
 
 test("contact page does not pretend to submit a non-functional contact form", () => {
