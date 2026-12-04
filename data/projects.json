@@ -32,14 +32,16 @@
   {
     "name": "Nkiru's Kitchen",
     "url": "projects/nkirus-kitchen.html",
+    "demoUrl": "https://richardsyops.github.io/Nkiru-s-Kitchen/",
     "category": "Frontend & interface design",
     "status": "experiment",
-    "statusLabel": "Frontend concept",
-    "summary": "A multi-page Nigerian restaurant website concept with responsive navigation, food photography, menu filters and a clearly labelled demo-only order form.",
+    "statusLabel": "Live demo · concept",
+    "summary": "A deployed multi-page Nigerian restaurant concept with menu search and filters, variant-aware shared basket, and a browser-only demo checkout and order tracker.",
     "technologies": [
       "HTML",
       "CSS",
-      "JavaScript"
+      "JavaScript",
+      "localStorage"
     ],
     "art": "kitchen"
   },
