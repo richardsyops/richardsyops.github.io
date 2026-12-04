@@ -84,3 +84,43 @@ test("project card rendering escapes content and constrains internal routes", ()
   assert.match(js, /safeUrl/);
   assert.ok(js.includes("const safeUrl = typeof p.url"));
 });
+
+
+test("homepage replaces the decorative monogram with a safe interactive workbench", () => {
+  const html = read("index.html");
+  const js = read("script.js");
+  assert.match(html, /data-terminal-form/);
+  assert.match(html, /data-terminal-output/);
+  assert.match(html, /data-command="projects"/);
+  assert.match(html, /Software with/);
+  assert.doesNotMatch(html, /BUILD<br>WITH INTENT/);
+  assert.match(js, /Guided portfolio terminal/);
+  assert.match(js, /never executes shell commands/);
+  for (const command of ["help", "projects", "stack", "approach", "clear"]) {
+    assert.ok(js.includes('case "' + command + '"') || command === "clear");
+  }
+});
+
+test("homepage project previews and copy are specific without fabricated metrics", () => {
+  const html = read("index.html");
+  assert.match(html, /mock-workspace/);
+  assert.match(html, /mock-exam/);
+  assert.match(html, /mock-kitchen/);
+  assert.match(html, /resumable attempts/);
+  assert.match(html, /demo-only order flow/);
+  assert.doesNotMatch(html, /\b(?:10k\+|99\.9%|1000\+ users)\b/i);
+  assert.doesNotMatch(html, /Ideas into|Curious by nature|Let's make.*matter/);
+});
+
+test("theme system has distinct surface treatments and accessible reveal behavior", () => {
+  const css = read("styles.css");
+  const js = read("script.js");
+  for (const theme of ["cyberpunk", "dark-tech", "minimal-premium", "modern-creative"]) {
+    assert.match(css, new RegExp('body\\[data-theme="' + theme + '"\\]'));
+  }
+  assert.match(css, /--page-texture/);
+  assert.match(css, /prefers-reduced-motion/);
+  assert.match(js, /IntersectionObserver/);
+  assert.match(js, /prefers-reduced-motion/);
+  assert.match(js, /event\.key !== "Escape"/);
+});
