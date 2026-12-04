@@ -289,3 +289,14 @@ body[data-theme="modern-creative"] .project-card-wide { border-radius: 12px 12px
   [data-reveal] { opacity: 1; transform: none; transition: none; }
   .mock-app, .mock-kitchen { transform: none !important; }
 }
+
+.site-header, .workbench, .project-card, .project-art, .project-card-body, .split-section, .cta, .tag, .button {
+  transition-property: background-color, color, border-color, box-shadow, transform;
+  transition-duration: .28s;
+  transition-timing-function: ease;
+}
+@media (prefers-reduced-motion: reduce) {
+  .site-header, .workbench, .project-card, .project-art, .project-card-body, .split-section, .cta, .tag, .button {
+    transition-duration: .01ms !important;
+  }
+}
