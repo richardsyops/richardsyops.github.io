@@ -6,7 +6,7 @@
   const themes = ["dark-tech", "minimal-premium", "modern-creative", "cyberpunk"];
   let savedTheme = null;
   try { savedTheme = localStorage.getItem(themeKey); } catch (_) {}
-  const initialTheme = themes.includes(savedTheme) ? savedTheme : "minimal-premium";
+  const initialTheme = themes.includes(savedTheme) ? savedTheme : "cyberpunk";
   root.dataset.theme = initialTheme;
   if (themeSelect) themeSelect.value = initialTheme;
   themeSelect?.addEventListener("change", () => {
@@ -66,4 +66,95 @@
       })
       .catch(() => { projectGrid.innerHTML = '<p class="notice">Project information could not be loaded. Please refresh the page.</p>'; });
   }
+
+  // Guided portfolio terminal: predefined information only; never executes shell commands.
+  const terminalForm = document.querySelector("[data-terminal-form]");
+  const terminalInput = document.querySelector("[data-terminal-input]");
+  const terminalOutput = document.querySelector("[data-terminal-output]");
+  const commandButtons = document.querySelectorAll("[data-command]");
+  const commandHelp = "Available commands: help, projects, stack, approach, clear.";
+  const addTerminalLine = (text, className = "terminal-response") => {
+    const line = document.createElement("p");
+    line.className = className;
+    line.textContent = text;
+    terminalOutput.append(line);
+  };
+  const addTerminalLink = (label, href) => {
+    const line = document.createElement("p");
+    line.className = "terminal-response";
+    const link = document.createElement("a");
+    link.href = href;
+    link.textContent = label + " ↗";
+    link.style.color = "var(--accent)";
+    line.append(link);
+    terminalOutput.append(line);
+  };
+  const runPortfolioCommand = rawCommand => {
+    if (!terminalOutput) return;
+    const command = String(rawCommand || "").trim().toLowerCase();
+    if (!command) return;
+    if (command === "clear") {
+      terminalOutput.replaceChildren();
+      addTerminalLine("Session cleared. Type help to see what you can inspect.", "terminal-muted");
+      return;
+    }
+    addTerminalLine("› " + command, "terminal-prompt");
+    switch (command) {
+      case "help":
+        addTerminalLine(commandHelp);
+        addTerminalLine("This is a read-only portfolio guide, not a system terminal.");
+        break;
+      case "projects":
+        addTerminalLine("Three featured builds. Open a case study for the implementation notes:");
+        addTerminalLink("Multi-LLM Workspace", "projects/multi-llm-workspace.html");
+        addTerminalLink("JAMB CBT Simulator", "projects/jamb-cbt-simulator.html");
+        addTerminalLink("Nkiru's Kitchen", "projects/nkirus-kitchen.html");
+        break;
+      case "stack":
+        addTerminalLine("Frontend: HTML, CSS, JavaScript. Application work: Python, FastAPI, SQLite. Other tools: Firebase, Git and GitHub.");
+        break;
+      case "approach":
+        addTerminalLine("I start with the user task, map the data and states, build the smallest useful version, then test the edge cases and mobile layout.");
+        break;
+      default:
+        addTerminalLine("Command not recognised. " + commandHelp, "terminal-muted");
+    }
+    terminalOutput.scrollTop = terminalOutput.scrollHeight;
+  };
+  terminalForm?.addEventListener("submit", event => {
+    event.preventDefault();
+    runPortfolioCommand(terminalInput?.value);
+    if (terminalInput) terminalInput.value = "";
+    terminalInput?.focus();
+  });
+  commandButtons.forEach(button => button.addEventListener("click", () => {
+    runPortfolioCommand(button.dataset.command);
+    terminalInput?.focus();
+  }));
+
+  // Reveal content as it enters view; leave it visible when motion is reduced.
+  const revealItems = document.querySelectorAll("[data-reveal]");
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduceMotion || !("IntersectionObserver" in window)) {
+    revealItems.forEach(item => item.classList.add("is-visible"));
+  } else {
+    const revealObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add("is-visible");
+        revealObserver.unobserve(entry.target);
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -35px 0px" });
+    revealItems.forEach(item => revealObserver.observe(item));
+  }
+
+  // Escape closes the compact navigation for keyboard users.
+  document.addEventListener("keydown", event => {
+    if (event.key !== "Escape" || !navigation?.classList.contains("open")) return;
+    navigation.classList.remove("open");
+    menuButton?.setAttribute("aria-expanded", "false");
+    if (menuButton) menuButton.textContent = "MENU +";
+    menuButton?.focus();
+  });
+
 })();
