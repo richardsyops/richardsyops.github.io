@@ -42,6 +42,16 @@ test("project directory data is valid and every case-study route exists", () => 
   }
 });
 
+test("Nkiru's Kitchen project entry exposes its deployed demo and honest status", () => {
+  const projects = JSON.parse(read("data/projects.json"));
+  const kitchen = projects.find(project => project.name === "Nkiru's Kitchen");
+  assert.ok(kitchen);
+  assert.equal(kitchen.demoUrl, "https://richardsyops.github.io/Nkiru-s-Kitchen/");
+  assert.equal(kitchen.status, "experiment");
+  assert.match(kitchen.statusLabel, /Live demo/);
+  assert.match(kitchen.summary, /browser-only demo checkout/);
+});
+
 test("project directory exposes search, status and technology filters", () => {
   const html = read("projects.html");
   const js = read("script.js");
@@ -58,6 +68,15 @@ test("case studies link to the verified source repositories", () => {
   assert.match(read("projects/multi-llm-workspace.html"), /github\.com\/richardsyops\/Multi-LLM-Unified-Workspace/);
   assert.match(read("projects/nkirus-kitchen.html"), /github\.com\/richardsyops\/Nkiru-s-Kitchen/);
   assert.match(read("projects/voidwalker-website.html"), /github\.com\/richardsyops\/voidwalker/);
+});
+
+test("Nkiru's Kitchen case study links to the live site and states demo limitations", () => {
+  const html = read("projects/nkirus-kitchen.html");
+  assert.match(html, /https:\/\/richardsyops\.github\.io\/Nkiru-s-Kitchen\//);
+  assert.match(html, /Open live demo/);
+  assert.match(html, /no real order is sent/);
+  assert.match(html, /no payment is collected/);
+  assert.match(html, /rel="noopener noreferrer"/);
 });
 
 test("contact page does not pretend to submit a non-functional contact form", () => {
@@ -84,7 +103,6 @@ test("project card rendering escapes content and constrains internal routes", ()
   assert.match(js, /safeUrl/);
   assert.ok(js.includes("const safeUrl = typeof p.url"));
 });
-
 
 test("homepage replaces the decorative monogram with a safe interactive workbench", () => {
   const html = read("index.html");
