@@ -1,0 +1,12 @@
+{
+  "name": "dauntless-dev-public-portfolio",
+  "private": true,
+  "description": "Multi-page Dauntless Dev portfolio with searchable project case studies",
+  "scripts": {
+    "test": "node --test tests/*.test.cjs",
+    "check": "node --check script.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

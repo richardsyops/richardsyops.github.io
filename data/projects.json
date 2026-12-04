@@ -1,0 +1,60 @@
+[
+  {
+    "name": "Multi-LLM Unified Workspace",
+    "url": "projects/multi-llm-workspace.html",
+    "category": "AI & productivity",
+    "status": "experiment",
+    "statusLabel": "Experiment",
+    "summary": "A FastAPI experiment connecting language-model requests, SQLite conversation history and optional web-search context. Runtime and security checks remain.",
+    "technologies": [
+      "Python",
+      "FastAPI",
+      "SQLite",
+      "OpenRouter"
+    ],
+    "art": "workspace"
+  },
+  {
+    "name": "JAMB CBT Practice Simulator",
+    "url": "projects/jamb-cbt-simulator.html",
+    "category": "Education & practice",
+    "status": "experiment",
+    "statusLabel": "Practice prototype",
+    "summary": "A browser-based CBT practice app with timed sessions, answer review, resumable attempts, tested scoring and offline app-shell caching after the first online load.",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "localStorage"
+    ],
+    "art": "exam"
+  },
+  {
+    "name": "Nkiru's Kitchen",
+    "url": "projects/nkirus-kitchen.html",
+    "category": "Frontend & interface design",
+    "status": "experiment",
+    "statusLabel": "Frontend concept",
+    "summary": "A multi-page Nigerian restaurant website concept with responsive navigation, food photography, menu filters and a clearly labelled demo-only order form.",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "art": "kitchen"
+  },
+  {
+    "name": "Void-Walker Website",
+    "url": "projects/voidwalker-website.html",
+    "category": "Frontend & personal branding",
+    "status": "experiment",
+    "statusLabel": "Website project",
+    "summary": "A multi-page personal website exploring responsive layouts, accessible navigation and project presentation.",
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "art": "voidwalker"
+  }
+]

@@ -3,147 +3,175 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f1eee7">
-  <meta name="description" content="Richard Oladele — software developer building useful digital products, web experiences and practical tools.">
-  <title>Richard Oladele — Developer & Digital Creator</title>
+  <meta name="description" content="Dauntless Dev builds web applications, software tools and practical digital systems from Nigeria. Explore selected projects and working prototypes.">
+  <meta name="theme-color" content="#0b0c14">
+  <title>Dauntless Dev — Software with a job to do</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
-<body>
-  <div class="grain" aria-hidden="true"></div>
+<body data-theme="cyberpunk">
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <a class="wordmark" href="#top" aria-label="Richard Dev home">R<span>.</span>D</a>
-    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">MENU <span>+</span></button>
-    <nav class="nav" aria-label="Main navigation">
-      <a href="#work">Selected work</a>
-      <a href="#about">About</a>
-      <a href="#capabilities">Capabilities</a>
-      <a href="#contact" class="nav-contact">Let's talk <span>↗</span></a>
-    </nav>
+    <a class="wordmark" href="index.html" aria-label="Dauntless Dev home">D<span>.</span>D</a>
+    <div class="header-right">
+      <nav class="nav" id="site-navigation" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a class="nav-contact" href="contact.html">Contact ↗</a>
+      </nav>
+      <label class="theme-control">VIEW
+        <select data-theme-select aria-label="Choose site theme">
+          <option value="cyberpunk">Cyberpunk</option>
+          <option value="dark-tech">Dark Tech</option>
+          <option value="minimal-premium">Minimalist Premium</option>
+          <option value="modern-creative">Modern Creative</option>
+        </select>
+      </label>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation">MENU +</button>
+    </div>
   </header>
 
-  <main id="top">
-    <section class="hero section-wrap">
-      <div class="hero-kicker"><span class="status-dot"></span> INDEPENDENT DEVELOPER · NIGERIA</div>
+  <main id="main">
+    <section class="hero container" aria-labelledby="hero-title">
       <div class="hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">DIGITAL CRAFT / 001</p>
-          <h1>Ideas into<br><em>useful</em> things<span class="period">.</span></h1>
-          <p class="hero-intro">I'm Richard Oladele — a developer and digital creator interested in building thoughtful software, useful web experiences and tools that solve real problems.</p>
-          <div class="hero-actions">
-            <a class="button button-dark" href="#work">Explore my work <span>↘</span></a>
-            <a class="text-link" href="#contact">Get in touch <span>↗</span></a>
+        <div class="hero-copy" data-reveal>
+          <p class="eyebrow"><span class="status-dot"></span> INDEPENDENT DEVELOPER · NIGERIA</p>
+          <h1 id="hero-title">Software with<br>a <span class="headline-mark">job to do.</span></h1>
+          <p class="hero-intro">I build web apps and practical software tools, then sweat the details: the data flow, edge cases, mobile layout and the bits that break.</p>
+          <p class="hero-context">Currently working across JavaScript, Python, Firebase and interface design.</p>
+          <div class="actions">
+            <a class="button" href="projects.html">See what I've built <span aria-hidden="true">↘</span></a>
+            <a class="button secondary" href="about.html">How I work <span aria-hidden="true">↗</span></a>
           </div>
         </div>
-        <aside class="hero-art" aria-label="Decorative typography">
-          <div class="art-top"><span>RICHARD DEV</span><span>EST. IN PROGRESS</span></div>
-          <div class="art-mark">R<span>/</span>D</div>
-          <div class="art-bottom"><span>BUILD WITH INTENTION.</span><span>9° N / 4° E</span></div>
-          <div class="art-stamp">RD<br><small>PORTFOLIO<br>2026</small></div>
-        </aside>
-      </div>
-      <div class="hero-footer"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 — 04</span></div>
-    </section>
 
-    <section class="work-section section-wrap" id="work">
-      <div class="section-heading">
-        <div><p class="eyebrow">A FEW THINGS I'M BUILDING</p><h2>Selected <em>work.</em></h2></div>
-        <p class="section-note">A growing collection of experiments, products and practical solutions. Some are actively evolving.</p>
-      </div>
-      <div class="project-list">
-        <article class="project project-featured">
-          <div class="project-visual tracker-visual">
-            <div class="visual-label">01 / SAFETY & CONNECTIVITY</div>
-            <div class="map-grid">
-              <span class="map-route"></span><span class="map-pin pin-one"></span><span class="map-pin pin-two"></span>
-              <div class="map-card"><span class="live-dot"></span> FAMILY NETWORK <b>CONNECTED</b><small>Location sharing concept</small></div>
+        <section class="workbench" aria-labelledby="workbench-title" data-reveal>
+          <div class="workbench-top">
+            <div><span class="workbench-kicker">DAUNTLESS DEV / LIVE WORKBENCH</span><h2 id="workbench-title">A little window into how I build.</h2></div>
+            <span class="live-indicator"><i></i> INTERACTIVE</span>
+          </div>
+          <div class="terminal" aria-label="Interactive project information terminal">
+            <div class="terminal-bar"><span class="terminal-lights" aria-hidden="true"><i></i><i></i><i></i></span><span>dauntless@workbench: ~</span><span>LOCAL SESSION</span></div>
+            <div class="terminal-output" data-terminal-output aria-live="polite" aria-atomic="true">
+              <p class="terminal-muted">Dauntless Dev / portfolio shell</p>
+              <p><span class="terminal-prompt">›</span> help</p>
+              <p class="terminal-response">Try a command below. This is a guided portfolio terminal, not a real shell.</p>
+              <p class="terminal-response"><b>projects</b> · <b>stack</b> · <b>approach</b> · <b>clear</b></p>
             </div>
-            <span class="visual-index">01</span>
+            <form class="terminal-form" data-terminal-form autocomplete="off">
+              <label class="terminal-prompt" for="terminal-command">›</label>
+              <input id="terminal-command" name="command" data-terminal-input type="text" maxlength="32" spellcheck="false" placeholder="type a command…" aria-label="Enter a portfolio command">
+              <button type="submit" aria-label="Run command">RUN ↵</button>
+            </form>
           </div>
-          <div class="project-info">
-            <div class="project-meta"><span>WEB APPLICATION</span><span>IN DEVELOPMENT</span></div>
-            <h3>Family Location<br><em>Tracker</em></h3>
-            <p>A privacy-conscious family location-sharing project focused on approved members, clear access and essential safety tools.</p>
-            <div class="tag-row"><span>JavaScript</span><span>Firebase</span><span>Leaflet</span></div>
-            <a class="project-link" href="https://github.com/richardsyops/Family-location-tracker-" target="_blank" rel="noreferrer">View repository <span>↗</span></a>
+          <div class="command-list" aria-label="Suggested commands">
+            <button type="button" data-command="projects">projects</button>
+            <button type="button" data-command="stack">stack</button>
+            <button type="button" data-command="approach">approach</button>
           </div>
-        </article>
+          <p class="workbench-foot">NO SHELL ACCESS · JUST THE WORK</p>
+        </section>
+      </div>
+      <div class="hero-foot kicker"><span>WEB APPLICATIONS · AUTOMATION · SOFTWARE TOOLS</span><span>01 / 04</span></div>
+    </section>
 
-        <article class="project project-reverse">
-          <div class="project-visual workspace-visual">
-            <div class="visual-label">02 / AI & PRODUCTIVITY</div>
-            <div class="window-ui">
-              <div class="window-bar"><i></i><i></i><i></i><span>UNIFIED WORKSPACE</span></div>
-              <div class="window-body"><div class="window-sidebar"><b>WORKSPACES</b><span>Overview</span><span>Models</span><span>History</span></div><div class="window-main"><small>YOUR AI WORKSPACE</small><strong>One place.<br>Multiple models.</strong><div class="fake-input">Ask something useful… <b>↑</b></div></div></div>
+    <section class="section container" aria-labelledby="selected-work-title">
+      <div class="section-head" data-reveal>
+        <div><p class="eyebrow">SELECTED WORK / 03 BUILDS</p><h2 class="section-title" id="selected-work-title">Things I've been<br>putting together.</h2></div>
+        <p class="section-note">A few projects that show how I think across interfaces, application logic and the details between them. Prototype status is stated plainly.</p>
+      </div>
+
+      <div class="project-grid featured-projects">
+        <article class="project-card" data-reveal>
+          <a href="projects/multi-llm-workspace.html" aria-label="Read the Multi-LLM Workspace case study">
+            <div class="project-art workspace" aria-hidden="true">
+              <div class="mock-app mock-workspace">
+                <div class="mock-top"><span>MODEL ROOM</span><span>● LOCAL</span></div>
+                <div class="mock-body"><div class="mock-sidebar"><i></i><i></i><i></i><i></i></div><div class="mock-content"><small>WORKSPACE / NEW THREAD</small><strong>One question.<br>Different models.</strong><div class="mock-models"><span>GPT</span><span>Claude</span><span>Gemini</span></div><div class="mock-line"></div><div class="mock-line short"></div></div></div>
+              </div>
+              <span class="preview-caption">CONCEPTUAL PREVIEW / 01</span>
             </div>
-            <span class="visual-index">02</span>
-          </div>
-          <div class="project-info">
-            <div class="project-meta"><span>DEVELOPER TOOL</span><span>EXPERIMENT</span></div>
-            <h3>Multi-LLM<br><em>Workspace</em></h3>
-            <p>An experimental workspace exploring how multiple language models and research tools can fit into one focused interface.</p>
-            <div class="tag-row"><span>Python</span><span>FastAPI</span><span>SQLite</span><span>OpenRouter</span></div>
-            <span class="project-link muted-link">Project details coming soon</span>
-          </div>
+            <div class="project-card-body">
+              <div class="meta"><span>AI & PRODUCTIVITY</span><span>EXPERIMENT</span></div>
+              <h3>Multi-LLM Workspace</h3>
+              <p>A FastAPI workspace exploring model switching, conversation history and optional web-search context in one place.</p>
+              <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">SQLite</span></div>
+              <span class="text-link">Read the build notes ↗</span>
+            </div>
+          </a>
         </article>
 
-        <article class="project">
-          <div class="project-visual agent-visual">
-            <div class="visual-label">03 / LOCAL AI</div>
-            <div class="terminal-ui"><div class="terminal-head">VOID_AGENT — LOCAL WORKSPACE</div><p><b>$</b> initialize workspace</p><p class="terminal-green">✓ local service ready</p><p><b>$</b> organize ideas<span class="cursor">_</span></p><div class="terminal-rule"></div><small>PRIVATE BY DESIGN · BUILT TO EXPLORE</small></div>
-            <span class="visual-index">03</span>
-          </div>
-          <div class="project-info">
-            <div class="project-meta"><span>LOCAL-FIRST TOOLING</span><span>EXPERIMENT</span></div>
-            <h3>Void-<em>Agent</em></h3>
-            <p>A local AI workspace prototype exploring a lightweight backend, persistent conversations and a practical interface for personal workflows.</p>
-            <div class="tag-row"><span>Python</span><span>FastAPI</span><span>SQLite</span><span>Ollama</span></div>
-            <span class="project-link muted-link">Project details coming soon</span>
-          </div>
+        <article class="project-card" data-reveal>
+          <a href="projects/jamb-cbt-simulator.html" aria-label="Read the JAMB CBT Simulator case study">
+            <div class="project-art exam" aria-hidden="true">
+              <div class="mock-app mock-exam">
+                <div class="mock-top"><span>CBT PRACTICE</span><span>QUESTION 08 / 40</span></div>
+                <div class="mock-exam-body"><div class="mock-timer">01:42:18 <small>TIME LEFT</small></div><strong>Which option best completes the statement?</strong><div class="mock-option selected">A <span>Review the first condition</span><b>✓</b></div><div class="mock-option">B <span>Skip to the next section</span></div><div class="mock-option">C <span>Submit the attempt</span></div><div class="mock-progress"><i></i></div></div>
+              </div>
+              <span class="preview-caption">CONCEPTUAL PREVIEW / 02</span>
+            </div>
+            <div class="project-card-body">
+              <div class="meta"><span>EDUCATION</span><span>PRACTICE PROTOTYPE</span></div>
+              <h3>JAMB CBT Simulator</h3>
+              <p>A browser-based exam practice tool with timed sessions, answer tracking, resumable attempts and review.</p>
+              <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+              <span class="text-link">Read the build notes ↗</span>
+            </div>
+          </a>
+        </article>
+
+        <article class="project-card project-card-wide" data-reveal>
+          <a href="projects/nkirus-kitchen.html" aria-label="Read the Nkiru's Kitchen case study">
+            <div class="project-art kitchen" aria-hidden="true">
+              <div class="mock-kitchen">
+                <div class="kitchen-brand">NKIRU'S <b>KITCHEN</b><span>GOOD FOOD. NO FUSS.</span></div>
+                <div class="kitchen-dishes"><div class="dish dish-one"><i></i></div><div class="dish dish-two"><i></i></div><div class="dish dish-three"><i></i></div></div>
+                <div class="kitchen-menu"><span>JOLLOF RICE</span><span>SOUPS</span><span>SMALL CHOPS</span></div>
+              </div>
+              <span class="preview-caption">CONCEPTUAL PREVIEW / 03</span>
+            </div>
+            <div class="project-card-body">
+              <div class="meta"><span>BUSINESS WEBSITE</span><span>FRONTEND CONCEPT</span></div>
+              <h3>Nkiru's Kitchen</h3>
+              <p>A multi-page Nigerian restaurant concept with menu filtering, food photography, a gallery and a demo-only order flow.</p>
+              <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+              <span class="text-link">Read the build notes ↗</span>
+            </div>
+          </a>
         </article>
       </div>
-      <p class="work-footnote">More work will be added as projects become ready to share. I prefer showing real progress over presenting unfinished ideas as finished products.</p>
+      <p class="directory-link">MORE BUILDS, EXPERIMENTS & NOTES <a href="projects.html">OPEN THE PROJECT DIRECTORY ↗</a></p>
     </section>
 
-    <section class="about-section" id="about">
-      <div class="section-wrap about-grid">
-        <div class="about-heading"><p class="eyebrow">A LITTLE ABOUT ME / 02</p><h2>Curious by<br>nature. <em>Builder</em><br>by practice.</h2></div>
-        <div class="about-copy">
-          <p class="about-lead">I enjoy working at the intersection of software, design and problem-solving.</p>
-          <p>My path combines software engineering, hands-on web development and creative work. I like understanding how things work, breaking complex problems into manageable pieces, and turning ideas into tools people can actually use.</p>
-          <p>Outside development, I work with visual design, documents and digital media. That mix helps me think beyond code — about clarity, usability and the experience around a product.</p>
-          <div class="about-signature">Richard Oladele <span>— Richard Dev</span></div>
+    <section class="split-section">
+      <div class="container split-grid">
+        <div data-reveal><p class="eyebrow">THE WAY I WORK</p><h2>I like knowing<br><span class="headline-mark">why it works.</span></h2></div>
+        <div class="copy" data-reveal>
+          <p class="lead">I don't stop at making the screen look right.</p>
+          <p>I want to understand what happens behind it: where the data lives, what happens when a request fails, how the layout behaves on a phone and whether the next person can understand the code. That's the part of building software I keep coming back to.</p>
+          <a class="text-link" href="about.html">A little more about me ↗</a>
         </div>
       </div>
     </section>
 
-    <section class="capabilities-section section-wrap" id="capabilities">
-      <div class="section-heading">
-        <div><p class="eyebrow">WHAT I BRING / 03</p><h2>Tools & <em>thinking.</em></h2></div>
-        <p class="section-note">A practical skill set that keeps growing through building, testing and learning.</p>
+    <section class="cta">
+      <div class="container" data-reveal>
+        <p class="eyebrow">GOT A PROJECT OR A CHALLENGE?</p>
+        <h2>Let's get<br>specific.</h2>
+        <p>Have a product idea, a role to discuss or a problem worth untangling? Show me what you're working on.</p>
+        <a class="button" href="contact.html">Start a conversation <span aria-hidden="true">↗</span></a>
       </div>
-      <div class="capability-grid">
-        <article><span class="cap-number">01</span><h3>Web development</h3><p>Building responsive interfaces and connecting them to useful backend services.</p><div class="tag-row"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Firebase</span></div></article>
-        <article><span class="cap-number">02</span><h3>Software & automation</h3><p>Exploring application logic, APIs, data storage and workflows that reduce repetitive work.</p><div class="tag-row"><span>Python</span><span>Java</span><span>FastAPI</span><span>SQLite</span></div></article>
-        <article><span class="cap-number">03</span><h3>Design & communication</h3><p>Creating clear visual materials and digital experiences with attention to hierarchy and detail.</p><div class="tag-row"><span>Graphic design</span><span>Branding</span><span>Documents</span><span>Digital media</span></div></article>
-      </div>
-    </section>
-
-    <section class="contact-section" id="contact">
-      <div class="section-wrap contact-inner">
-        <p class="eyebrow">HAVE A GOOD PROBLEM? / 04</p>
-        <h2>Let's make<br><em>something matter.</em></h2>
-        <p>Have a project, opportunity or interesting problem? I'd like to hear about it.</p>
-        <div class="contact-actions">
-          <a class="button button-light" href="https://github.com/richardsyops" target="_blank" rel="noreferrer">Find me on GitHub <span>↗</span></a>
-          <a class="contact-social" href="https://github.com/richardsyops" target="_blank" rel="noreferrer">GITHUB / @RICHARDSYOPS ↗</a>
-        </div>
-      </div>
-      <footer class="site-footer section-wrap"><a class="wordmark footer-mark" href="#top">R<span>.</span>D</a><span>DESIGNED & BUILT BY RICHARD OLADELE</span><a href="#top">BACK TO TOP ↑</a><span>© <b id="year">2026</b></span></footer>
     </section>
   </main>
+
+  <footer class="site-footer container">
+    <a class="wordmark" href="index.html">D<span>.</span>D</a>
+    <span>INDEPENDENTLY BUILT · NIGERIA</span>
+    <a href="contact.html">GET IN TOUCH ↗</a>
+    <span>© <b data-year>2026</b></span>
+  </footer>
 </body>
 </html>
