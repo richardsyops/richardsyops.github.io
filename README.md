@@ -26,8 +26,8 @@ Open http://localhost:8000.
 
 Project entries are labelled according to their current state. Experiments and prototypes are not presented as production-ready products.
 
-The Nkiru's Kitchen case study reflects the multi-page concept and labels the order form as a non-sending demo. The Contact page links to the GitHub profile rather than displaying an unverified email address or a non-functional form.
+The Nkiru's Kitchen case study describes the current landing-page concept. A multi-page menu revision is in review, and its order summary remains a local demonstration only; it does not submit a real order.
 
 ## Deployment
 
-GitHub Pages can serve this repository directly from the root of the `main` branch. Review the feature branch, test all pages and themes, then merge when ready.
+GitHub Pages can serve this repository directly from the root of the `main` branch.

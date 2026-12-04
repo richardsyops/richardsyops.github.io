@@ -35,7 +35,7 @@
     "category": "Frontend & interface design",
     "status": "experiment",
     "statusLabel": "Frontend concept",
-    "summary": "A multi-page Nigerian restaurant website concept with responsive navigation, food photography, menu filters and a clearly labelled demo-only order form.",
+    "summary": "A responsive Nigerian restaurant landing-page concept. A multi-page menu and demo-basket revision is under review; no real orders are submitted.",
     "technologies": [
       "HTML",
       "CSS",
