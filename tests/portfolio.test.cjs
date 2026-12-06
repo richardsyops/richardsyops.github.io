@@ -148,12 +148,12 @@ test("all pages provide search descriptions and safe external new-tab links", ()
   for (const page of pages) {
     const html = read(page);
     assert.match(html, /<html[^>]+lang=["']en["']/i, page);
-    assert.match(html, /<meta\\s+name=["']description["']\\s+content=["'][^"']{40,}["']/i, page);
-    for (const image of html.matchAll(/<img\\b[^>]*>/gi)) {
-      assert.match(image[0], /\\balt=["'][^"']*["']/i, page + " image needs alt text");
+    assert.match(html, /<meta\s+name=["']description["']\s+content=["'][^"']{40,}["']/i, page);
+    for (const image of html.matchAll(/<img\b[^>]*>/gi)) {
+      assert.match(image[0], /\balt=["'][^"']*["']/i, page + " image needs alt text");
     }
-    for (const link of html.matchAll(/<a\\b[^>]*target=["']_blank["'][^>]*>/gi)) {
-      assert.match(link[0], /\\brel=["'][^"']*noopener[^"']*["']/i, page + " new-tab link needs noopener");
+    for (const link of html.matchAll(/<a\b[^>]*target=["']_blank["'][^>]*>/gi)) {
+      assert.match(link[0], /\brel=["'][^"']*noopener[^"']*["']/i, page + " new-tab link needs noopener");
     }
   }
 });
