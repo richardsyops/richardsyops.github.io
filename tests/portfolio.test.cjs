@@ -142,3 +142,27 @@ test("theme system has distinct surface treatments and accessible reveal behavio
   assert.match(js, /prefers-reduced-motion/);
   assert.match(js, /event\.key !== "Escape"/);
 });
+
+
+test("all pages provide search descriptions and safe external new-tab links", () => {
+  for (const page of pages) {
+    const html = read(page);
+    assert.match(html, /<html[^>]+lang=["']en["']/i, page);
+    assert.match(html, /<meta\\s+name=["']description["']\\s+content=["'][^"']{40,}["']/i, page);
+    for (const image of html.matchAll(/<img\\b[^>]*>/gi)) {
+      assert.match(image[0], /\\balt=["'][^"']*["']/i, page + " image needs alt text");
+    }
+    for (const link of html.matchAll(/<a\\b[^>]*target=["']_blank["'][^>]*>/gi)) {
+      assert.match(link[0], /\\brel=["'][^"']*noopener[^"']*["']/i, page + " new-tab link needs noopener");
+    }
+  }
+});
+
+test("project statuses use the supported honest labels and live demo URLs are HTTPS", () => {
+  const projects = JSON.parse(read("data/projects.json"));
+  const statuses = new Set(["experiment", "prototype", "live-demo", "completed"]);
+  for (const project of projects) {
+    assert.ok(statuses.has(project.status), project.name + " has an unsupported status");
+    if (project.demoUrl) assert.equal(new URL(project.demoUrl).protocol, "https:");
+  }
+});
