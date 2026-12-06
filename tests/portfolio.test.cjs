@@ -148,7 +148,7 @@ test("all pages provide search descriptions and safe external new-tab links", ()
   for (const page of pages) {
     const html = read(page);
     assert.match(html, /<html[^>]+lang=["']en["']/i, page);
-    assert.match(html, /<meta\s+name=["']description["']\s+content=["'][^"']{40,}["']/i, page);
+    assert.match(html, /<meta\s+name="description"\s+content="[^"]{40,}"/i, page);
     for (const image of html.matchAll(/<img\b[^>]*>/gi)) {
       assert.match(image[0], /\balt=["'][^"']*["']/i, page + " image needs alt text");
     }
