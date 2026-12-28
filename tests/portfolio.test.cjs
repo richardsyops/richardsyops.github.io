@@ -73,7 +73,7 @@ test("case studies link to the verified source repositories", () => {
   assert.match(read("projects/nkirus-kitchen.html"), /github\.com\/richardsyops\/Nkiru-s-Kitchen/);
   assert.match(read("projects/myyear-recap.html"), /github\.com\/richardsyops\/myyear-recap/);
   assert.match(read("projects/skillforge-learning.html"), /github\.com\/richardsyops\/skillforge-learning/);
-  assert.match(read("projects/family-location-tracker.html"), /github\.com\/richardsyops\/Family-location-tracker-/);
+  assert.match(read("projects/family-location-tracker.html"), /github\\.com\\/Team-Daredevil\\/Family-location-tracker-/);
   assert.match(read("projects/december-product-lab.html"), /github\.com\/richardsyops\/december-projects-hub/);
   assert.match(read("projects/voidwalker-website.html"), /ARCHIVED PROJECT/);
   assert.match(read("projects/voidwalker-website.html"), /href="\.\.\/index\.html"/);
