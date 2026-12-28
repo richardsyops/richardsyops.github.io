@@ -76,7 +76,7 @@ test("case studies link to the verified source repositories", () => {
   assert.match(read("projects/family-location-tracker.html"), /github\.com\/richardsyops\/Family-location-tracker-/);
   assert.match(read("projects/december-product-lab.html"), /github\.com\/richardsyops\/december-projects-hub/);
   assert.match(read("projects/voidwalker-website.html"), /ARCHIVED PROJECT/);
-  assert.match(read("projects/voidwalker-website.html"), /richardsyops\.github\.io/);
+  assert.match(read("projects/voidwalker-website.html"), /href="\.\.\/index\.html"/);
 });
 
 test("Nkiru's Kitchen case study links to the live site and states demo limitations", () => {
