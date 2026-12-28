@@ -46,17 +46,68 @@
     "art": "kitchen"
   },
   {
-    "name": "Void-Walker Website",
-    "url": "projects/voidwalker-website.html",
-    "category": "Frontend & personal branding",
+    "name": "MyYear Recap",
+    "url": "projects/myyear-recap.html",
+    "demoUrl": "https://myyear-recap-e6vbcfz6u-dauntlessdd667s-projects.vercel.app",
+    "category": "Personal data & reflection",
     "status": "experiment",
-    "statusLabel": "Website project",
-    "summary": "A multi-page personal website exploring responsive layouts, accessible navigation and project presentation.",
+    "statusLabel": "Live · offline-first",
+    "summary": "A private yearbook for memories and milestones, with IndexedDB persistence, validated JSON backups, print-ready pages and an offline PWA shell.",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "IndexedDB",
+      "Vite",
+      "PWA"
+    ],
+    "art": "workspace"
+  },
+  {
+    "name": "SkillForge Learning",
+    "url": "projects/skillforge-learning.html",
+    "demoUrl": "https://skillforge-learning-tango-28dx5evgc-dauntlessdd667s-projects.vercel.app",
+    "category": "Education & developer tools",
+    "status": "experiment",
+    "statusLabel": "Live · browser workbench",
+    "summary": "A browser-first JavaScript learning product with six guided modules, coding challenges, local progress and sandboxed assessment runs.",
+    "technologies": [
+      "JavaScript",
+      "Node.js",
+      "Playwright",
+      "localStorage"
+    ],
+    "art": "workspace"
+  },
+  {
+    "name": "Family Live Location Tracker",
+    "url": "projects/family-location-tracker.html",
+    "category": "Maps & realtime systems",
+    "status": "experiment",
+    "statusLabel": "Prototype · Firebase setup",
+    "summary": "A consent-first family location prototype with approval-gated membership, live GPS markers, a family sidebar and an SOS status signal.",
+    "technologies": [
+      "JavaScript",
+      "Firebase",
+      "Leaflet",
+      "Realtime Database"
+    ],
+    "art": "tracker"
+  },
+  {
+    "name": "December Product Lab",
+    "url": "projects/december-product-lab.html",
+    "category": "Product engineering",
+    "status": "development",
+    "statusLabel": "Eight local-first builds",
+    "summary": "A suite of distinct product prototypes exploring personal finance, civic reporting, queues, creator workflows, events, yearbooks and developer learning.",
     "technologies": [
       "HTML",
       "CSS",
-      "JavaScript"
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "IndexedDB"
     ],
-    "art": "voidwalker"
+    "art": "workspace"
   }
 ]
