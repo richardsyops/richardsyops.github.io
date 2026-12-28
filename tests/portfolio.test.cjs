@@ -12,6 +12,10 @@ const pages = [
   "projects/multi-llm-workspace.html",
   "projects/jamb-cbt-simulator.html",
   "projects/nkirus-kitchen.html",
+  "projects/myyear-recap.html",
+  "projects/skillforge-learning.html",
+  "projects/family-location-tracker.html",
+  "projects/december-product-lab.html",
   "projects/voidwalker-website.html",
 ];
 const read = (file) => fs.readFileSync(path.join(root, file), "utf8");
@@ -33,7 +37,7 @@ test("all public pages include shared navigation, theme control and local assets
 
 test("project directory data is valid and every case-study route exists", () => {
   const projects = JSON.parse(read("data/projects.json"));
-  assert.equal(projects.length, 4);
+  assert.equal(projects.length, 7);
   for (const project of projects) {
     assert.ok(project.name);
     assert.ok(project.summary);
@@ -67,7 +71,12 @@ test("case studies link to the verified source repositories", () => {
   assert.match(read("projects/jamb-cbt-simulator.html"), /github\.com\/richardsyops\/jamb-cbt-practice/);
   assert.match(read("projects/multi-llm-workspace.html"), /github\.com\/richardsyops\/Multi-LLM-Unified-Workspace/);
   assert.match(read("projects/nkirus-kitchen.html"), /github\.com\/richardsyops\/Nkiru-s-Kitchen/);
-  assert.match(read("projects/voidwalker-website.html"), /github\.com\/richardsyops\/voidwalker/);
+  assert.match(read("projects/myyear-recap.html"), /github\.com\/richardsyops\/myyear-recap/);
+  assert.match(read("projects/skillforge-learning.html"), /github\.com\/richardsyops\/skillforge-learning/);
+  assert.match(read("projects/family-location-tracker.html"), /github\.com\/richardsyops\/Family-location-tracker-/);
+  assert.match(read("projects/december-product-lab.html"), /github\.com\/richardsyops\/december-projects-hub/);
+  assert.match(read("projects/voidwalker-website.html"), /ARCHIVED PROJECT/);
+  assert.match(read("projects/voidwalker-website.html"), /richardsyops\.github\.io/);
 });
 
 test("Nkiru's Kitchen case study links to the live site and states demo limitations", () => {
@@ -160,7 +169,7 @@ test("all pages provide search descriptions and safe external new-tab links", ()
 
 test("project statuses use the supported honest labels and live demo URLs are HTTPS", () => {
   const projects = JSON.parse(read("data/projects.json"));
-  const statuses = new Set(["experiment", "prototype", "live-demo", "completed"]);
+  const statuses = new Set(["development", "experiment", "prototype", "live-demo", "completed"]);
   for (const project of projects) {
     assert.ok(statuses.has(project.status), project.name + " has an unsupported status");
     if (project.demoUrl) assert.equal(new URL(project.demoUrl).protocol, "https:");
