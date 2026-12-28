@@ -10,6 +10,7 @@ A responsive, multi-page portfolio for Dauntless Dev, built with plain HTML, CSS
 - Searchable and filterable project directory loaded from `data/projects.json`.
 - Project case studies link to their source repositories and available live demos.
 - Responsive navigation and reduced-motion support.
+- Automated checks for page language and descriptions, safe external links, project status labels and HTTPS demo URLs.
 - No runtime build step or framework; Node is used only for dependency-free validation.
 
 ## Run locally
