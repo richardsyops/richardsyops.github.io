@@ -48,7 +48,7 @@
   {
     "name": "MyYear Recap",
     "url": "projects/myyear-recap.html",
-    "demoUrl": "https://myyear-recap-e6vbcfz6u-dauntlessdd667s-projects.vercel.app",
+    "demoUrl": "https://myyear-recap.vercel.app",
     "category": "Personal data & reflection",
     "status": "experiment",
     "statusLabel": "Live · offline-first",
@@ -65,7 +65,7 @@
   {
     "name": "SkillForge Learning",
     "url": "projects/skillforge-learning.html",
-    "demoUrl": "https://skillforge-learning-tango-28dx5evgc-dauntlessdd667s-projects.vercel.app",
+    "demoUrl": "https://skillforge-learning-tango.vercel.app",
     "category": "Education & developer tools",
     "status": "experiment",
     "statusLabel": "Live · browser workbench",
